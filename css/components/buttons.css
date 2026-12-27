@@ -1,0 +1,39 @@
+.login-button {
+  border: 1px solid var(--api-div-footer-bg);
+  padding: 0.7rem 1.3rem;
+  font-size: 1rem;
+  background-color: white;
+  border-radius: var(--secondary-border-radius);
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out,
+    transform 0.3s ease-in-out;
+  white-space: nowrap;
+}
+
+.get-started-button {
+  background-color: var(--primary-green-color);
+  border: none;
+  font-size: 1rem;
+  padding: 0.7rem 1.3rem;
+  border-radius: var(--secondary-border-radius);
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out,
+    transform 0.3s ease-in-out;
+  white-space: nowrap;
+}
+
+.login-button:hover {
+  background-color: var(--hover-effect-color);
+  transform: translateY(-0.2rem);
+}
+
+.get-started-button:hover {
+  background-color: rgb(151, 208, 133);
+  transform: translateY(-0.2rem);
+}
+
+@media (max-width: 767px) {
+  .login-button {
+    display: none;
+  }
+}
